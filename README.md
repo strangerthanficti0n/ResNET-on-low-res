@@ -1,3 +1,8 @@
-# ResNET-on-low-res
-Training pretrained resnet models on low-resolution images. Namely, the models are trained on MedMNIST (bloodMNIST) and EuroSAT datasets.
-ResnetXYEURO and ResnetXYMED are trained on EuroSAT and MedMNIST (bloodMNIST) respectively.
+# ResNet-on-Low-Res
+
+Training pretrained ResNet models on low-resolution images, specifically **BloodMNIST** (from MedMNIST) and **EuroSAT**.
+
+## Naming Convention
+
+* **`ResnetXYEURO`** — Trained on **EuroSAT** (satellite land-use imagery).
+* **`ResnetXYMED`** — Trained on **BloodMNIST** (MedMNIST blood cell microscopy).
