@@ -1,6 +1,6 @@
 # ResNet-on-Low-Res
 
-Training pretrained ResNet models on low-resolution images, specifically **BloodMNIST** (from MedMNIST) and **EuroSAT**.
+Training pretrained ResNet models provided by torchvision on low-resolution images, specifically **BloodMNIST** (from MedMNIST) and **EuroSAT**.
 
 ## Naming Convention
 
